@@ -73,7 +73,7 @@
     function homeUrl() {
         var appId = String(global.location.pathname || "").split("/").filter(Boolean).pop();
         if (!/^b[a-z0-9]{8}$/i.test(appId)) { throw new Error("Unable to determine the Quickbase application home URL."); }
-        return "/db/" + encodeURIComponent(appId) + "?a=td";
+        return "/nav/app/" + encodeURIComponent(appId) + "/action/appoverview";
     }
     function setBusy(message) { $("#loadingState").text(message || "").toggle(!!message); }
     function matchesAllowedUser(user) {
